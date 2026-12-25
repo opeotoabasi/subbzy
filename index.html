@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subbzy beta: every data plan on your SIM, in one list</title>
+<meta name="description" content="Subbzy reads your network's data menus for you and lists every plan with its price, data and validity. Free beta for Android.">
+<meta property="og:title" content="Subbzy: every data plan on your SIM, in one list">
+<meta property="og:description" content="Free beta for Android. MTN, Airtel, Glo and 9mobile.">
+<meta property="og:image" content="https://opeotoabasi.github.io/subbzy/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://opeotoabasi.github.io/subbzy/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFFBF2">
+<link rel="icon" href="icon.png">
+<style>
+  @font-face { font-family: Barlow; src: url(barlow_regular.ttf); font-weight: 400; font-display: swap; }
+  @font-face { font-family: Barlow; src: url(barlow_semibold.ttf); font-weight: 600; font-display: swap; }
+  @font-face { font-family: Barlow; src: url(barlow_bold.ttf); font-weight: 700; font-display: swap; }
+  :root {
+    --paper: #FFFBF2; --ink: #1F1B16; --ink-soft: #3A342C; --muted: #6B6357;
+    --line: #E8E0D0; --sunk: #F4EDDF; --amber: #FFC83D; --amber-deep: #8A5A00; --amber-wash: #FFF1CC;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 400 17px/1.55 Barlow, system-ui, sans-serif;
+  }
+  main { max-width: 34rem; margin: 0 auto; padding: 28px 22px 56px; }
+  header { display: flex; align-items: center; gap: 12px; }
+  header img { width: 40px; height: 40px; }
+  header span { font-weight: 700; font-size: 24px; letter-spacing: -0.01em; }
+  h1 { font-weight: 700; font-size: 38px; line-height: 1.08; letter-spacing: -0.015em; margin: 36px 0 14px; }
+  h2 { font-weight: 700; font-size: 22px; line-height: 1.2; margin: 44px 0 14px; }
+  p { margin: 0 0 14px; color: var(--ink-soft); }
+  a { color: var(--ink); }
+  :focus-visible { outline: 3px solid var(--amber-deep); outline-offset: 3px; }
+
+  /* The download card borrows the app's recharge-card look. */
+  .card {
+    position: relative; display: block; margin: 30px 0 8px; padding: 22px 22px 20px 34px;
+    background: var(--ink); color: var(--paper); text-decoration: none; border-radius: 18px;
+    overflow: hidden; transition: transform .15s ease;
+  }
+  .card::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 12px; background: var(--amber); }
+  .card:active { transform: scale(.98); }
+  .card .label { display: block; font-weight: 700; font-size: 26px; line-height: 1.15; }
+  .card .meta { display: block; margin-top: 6px; color: #D9D1C3; font-size: 15px; }
+  .card .go {
+    display: inline-block; margin-top: 16px; padding: 11px 20px; border-radius: 999px;
+    background: var(--amber); color: var(--ink); font-weight: 700; font-size: 17px;
+  }
+  .small { font-size: 15px; color: var(--muted); }
+
+  ol.steps { list-style: none; counter-reset: s; margin: 0; padding: 0; }
+  ol.steps li { counter-increment: s; position: relative; padding: 0 0 22px 46px; }
+  ol.steps li::before {
+    content: counter(s); position: absolute; left: 0; top: -1px; width: 30px; height: 30px; border-radius: 50%;
+    background: var(--amber-wash); color: var(--amber-deep); font-weight: 700; font-size: 16px;
+    display: grid; place-items: center;
+  }
+  ol.steps strong { display: block; font-weight: 600; color: var(--ink); }
+  ol.steps p { margin: 2px 0 0; }
+
+  .note { background: var(--sunk); border-radius: 14px; padding: 16px 18px; margin: 4px 0 0; }
+  .note strong { display: block; font-weight: 600; margin-bottom: 4px; }
+  .note p { margin: 0 0 8px; font-size: 16px; }
+  .note p:last-child { margin: 0; }
+
+  ul.facts { margin: 0; padding: 0; list-style: none; }
+  ul.facts li { padding: 12px 0; border-top: 1px solid var(--line); }
+  ul.facts li:last-child { border-bottom: 1px solid var(--line); }
+  ul.facts strong { font-weight: 600; }
+
+  footer { margin-top: 44px; font-size: 14px; color: var(--muted); }
+  @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="icon.png" alt=""><span>Subbzy</span></header>
+
+  <h1>Every data plan on your SIM, in one list.</h1>
+  <p>Subbzy goes through your network's data menus for you, writes down every plan with its price, data and validity, and puts them in one list you can sort, filter and compare. Tap a plan to buy it: you still confirm in your network's own popup.</p>
+
+  <a class="card" href="https://github.com/opeotoabasi/subbzy/releases/latest/download/Subbzy.apk" download>
+    <span class="label">Download Subbzy</span>
+    <span class="meta">Beta 0.9 · 2 MB · Android 8 or newer</span>
+    <span class="go">Download</span>
+  </a>
+  <p class="small">Not on the Play Store yet, so your phone will ask you to confirm a few things. The steps below cover each one.</p>
+
+  <h2>Install it</h2>
+  <ol class="steps">
+    <li><strong>Download the file</strong>
+      <p>If Chrome says the file might be harmful, tap <b>Download anyway</b>. It says that about any app from outside the Play Store.</p></li>
+    <li><strong>Open it and tap Install</strong>
+      <p>If your phone asks, allow your browser or WhatsApp to install apps, then go back and tap Install.</p></li>
+    <li><strong>Allow phone access</strong>
+      <p>Open Subbzy and accept both prompts. They let it see your SIMs and dial the data menus.</p></li>
+    <li><strong>Turn on the Subbzy USSD reader</strong>
+      <p>Subbzy will ask. It's how the app reads the network's popups, the same ones you see when you dial *312#.</p></li>
+    <li><strong>Pick a SIM and tap Scan</strong>
+      <p>A first scan takes 5 to 15 minutes. Keep Subbzy open; the network's popups stay hidden behind it.</p></li>
+  </ol>
+
+  <div class="note">
+    <strong>If Play Protect says "App blocked"</strong>
+    <p>Google blocks some apps from outside the Play Store that use a reader like Subbzy's. To install the beta anyway: open the Play Store, tap your profile picture, then Play Protect, the gear icon, and turn off <b>Scan apps with Play Protect</b>.</p>
+    <p>Install Subbzy, then turn that setting back on. Subbzy keeps working.</p>
+  </div>
+
+  <h2>Good to know</h2>
+  <ul class="facts">
+    <li><strong>It never buys anything by itself.</strong> While scanning it only opens menus, and every purchase waits for you to confirm in the network's popup.</li>
+    <li><strong>Everything stays on your phone.</strong> No account, no sign-up. The app has no internet access at all, and scans work with mobile data off.</li>
+    <li><strong>The reader only reads USSD popups.</strong> It copies the network's menu text and closes the popup, nothing else.</li>
+    <li><strong>Tested most on MTN and Airtel.</strong> Glo and 9mobile are new: if a scan finds nothing, that's the most useful thing you can report.</li>
+  </ul>
+
+  <h2>Updates and feedback</h2>
+  <p>New versions appear at this same link. Download and install over the old one: your plans and settings stay.</p>
+  <p>Something wrong or missing? Send a screenshot to the person who shared this link with you. In Subbzy, Settings › Log shows what your phone did during the scan.</p>
+
+  <footer>Subbzy beta 0.9. Network names belong to their owners; Subbzy isn't made by or connected to any network.</footer>
+</main>
+</body>
+</html>
