@@ -5,5 +5,8 @@
   "message": "",
   "download": "https://opeotoabasi.github.io/subbzy/",
   "extend": {},
-  "stats": null
+  "stats": {
+    "host": "https://eu.i.posthog.com",
+    "key": "phc_wy9bguagKV6ABFzziontaiaNHMY9DmbTyEQgGFVYrwTW"
+  }
 }
