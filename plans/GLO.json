@@ -1,5 +1,5 @@
 {
- "finishedAt": 1798296214495,
+ "finishedAt": 1798300367241,
  "plans": [
   {
    "label": "N1600=2.5GB +Bonus of 500MB to 7.5GB 30Days",
@@ -224,21 +224,289 @@
     "5",
     "8"
    ]
+  },
+  {
+   "label": "N100 = 125MB 1 day",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Daily"
+   ],
+   "dataText": "125MB",
+   "dataMb": 125,
+   "priceNaira": 100,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": null
+  },
+  {
+   "label": "N200 = 275MB 2 days",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Daily"
+   ],
+   "dataText": "275MB",
+   "dataMb": 275,
+   "priceNaira": 200,
+   "validityText": "2 days",
+   "validityHours": 48,
+   "dialRoute": null
+  },
+  {
+   "label": "N500 = 1.5GB 7 days",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Weekly"
+   ],
+   "dataText": "1.5GB",
+   "dataMb": 1536,
+   "priceNaira": 500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N1,000 = 3.7GB 7 days",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Weekly"
+   ],
+   "dataText": "3.7GB",
+   "dataMb": 3788.8,
+   "priceNaira": 1000,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N1,500 = 6GB 7 days",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Weekly"
+   ],
+   "dataText": "6GB",
+   "dataMb": 6144,
+   "priceNaira": 1500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N2,000 = 9GB 7 days",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Weekly"
+   ],
+   "dataText": "9GB",
+   "dataMb": 9216,
+   "priceNaira": 2000,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N5,000 = 24.5GB 7 days",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Weekly"
+   ],
+   "dataText": "24.5GB",
+   "dataMb": 25088,
+   "priceNaira": 5000,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N1,500 = 5.2GB 30 days",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Monthly"
+   ],
+   "dataText": "5.2GB",
+   "dataMb": 5324.8,
+   "priceNaira": 1500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "N2,000 = 6.25GB 30 days",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Monthly"
+   ],
+   "dataText": "6.25GB",
+   "dataMb": 6400,
+   "priceNaira": 2000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "N3,000 = 10.5GB 30 days",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Monthly"
+   ],
+   "dataText": "10.5GB",
+   "dataMb": 10752,
+   "priceNaira": 3000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "N5,000 = 16.5GB 30 days",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Monthly"
+   ],
+   "dataText": "16.5GB",
+   "dataMb": 16896,
+   "priceNaira": 5000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "N10,000 = 42GB 30 days",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Monthly"
+   ],
+   "dataText": "42GB",
+   "dataMb": 43008,
+   "priceNaira": 10000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "N200 = 500MB 1 hr",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Hourly"
+   ],
+   "dataText": "500MB",
+   "dataMb": 500,
+   "priceNaira": 200,
+   "validityText": "1 hr",
+   "validityHours": 1,
+   "dialRoute": null
+  },
+  {
+   "label": "N300 = 1GB 2 hrs",
+   "code": "",
+   "path": [
+    "Glo website",
+    "Hourly"
+   ],
+   "dataText": "1GB",
+   "dataMb": 1024,
+   "priceNaira": 300,
+   "validityText": "2 hrs",
+   "validityHours": 2,
+   "dialRoute": null
+  },
+  {
+   "label": "N250 = 1GB 1 day YouTube only (5 hours)",
+   "code": "",
+   "path": [
+    "Glo website",
+    "YouTube Special"
+   ],
+   "dataText": "1GB",
+   "dataMb": 1024,
+   "priceNaira": 250,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": null
+  },
+  {
+   "label": "N600 = 3GB 2 days YouTube only (14 hours)",
+   "code": "",
+   "path": [
+    "Glo website",
+    "YouTube Special"
+   ],
+   "dataText": "3GB",
+   "dataMb": 3072,
+   "priceNaira": 600,
+   "validityText": "2 days",
+   "validityHours": 48,
+   "dialRoute": null
+  },
+  {
+   "label": "N200 = 1GB 1 day (Glo Café app only)",
+   "code": "",
+   "path": [
+    "Glo Café app",
+    "App only bundles"
+   ],
+   "dataText": "1GB",
+   "dataMb": 1024.0,
+   "priceNaira": 200,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": null
+  },
+  {
+   "label": "N300 = 2GB 1 day (Glo Café app only)",
+   "code": "",
+   "path": [
+    "Glo Café app",
+    "App only bundles"
+   ],
+   "dataText": "2GB",
+   "dataMb": 2048.0,
+   "priceNaira": 300,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": null
+  },
+  {
+   "label": "N500 = 3.5GB 2 days (Glo Café app only)",
+   "code": "",
+   "path": [
+    "Glo Café app",
+    "App only bundles"
+   ],
+   "dataText": "3.5GB",
+   "dataMb": 3584.0,
+   "priceNaira": 500,
+   "validityText": "2 days",
+   "validityHours": 48,
+   "dialRoute": null
+  },
+  {
+   "label": "N2,000 = 15GB 7 days (Glo Café app only)",
+   "code": "",
+   "path": [
+    "Glo Café app",
+    "App only bundles"
+   ],
+   "dataText": "15GB",
+   "dataMb": 15360.0,
+   "priceNaira": 2000,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
   }
  ],
  "pages": [
-  {
-   "code": "*312*1#",
-   "path": [
-    "Buy Data"
-   ],
-   "response": "1.Proceed ( Auto-Renew)\n2.Proceed (One-off)\n99.Back\n0.Exit",
-   "error": null,
-   "route": [
-    "*312#",
-    "1"
-   ]
-  },
   {
    "code": "*312*7#",
    "path": [
