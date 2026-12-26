@@ -1,0 +1,300 @@
+{
+ "finishedAt": 1798296214495,
+ "plans": [
+  {
+   "label": "N1600=2.5GB +Bonus of 500MB to 7.5GB 30Days",
+   "code": "*312*7*1#",
+   "path": [
+    "Magic Data Bundles"
+   ],
+   "dataText": "2.5GB",
+   "dataMb": 2560,
+   "priceNaira": 1600,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312#",
+    "7",
+    "1"
+   ]
+  },
+  {
+   "label": "N3500 =8GB + Bonus 1GB to 12GB 30Days",
+   "code": "*312*7*2#",
+   "path": [
+    "Magic Data Bundles"
+   ],
+   "dataText": "8GB",
+   "dataMb": 8192,
+   "priceNaira": 3500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312#",
+    "7",
+    "2"
+   ]
+  },
+  {
+   "label": "N2000 =6GB(Daily 410MB) 15Days",
+   "code": "*312*9*1#",
+   "path": [
+    "AlwaysOn Data"
+   ],
+   "dataText": "6GB",
+   "dataMb": 6144,
+   "priceNaira": 2000,
+   "validityText": "15 days",
+   "validityHours": 360,
+   "dialRoute": [
+    "*312#",
+    "9",
+    "1"
+   ]
+  },
+  {
+   "label": "N3500 =15GB(Daily 512MB) 30Days",
+   "code": "*312*9*2#",
+   "path": [
+    "AlwaysOn Data"
+   ],
+   "dataText": "15GB",
+   "dataMb": 15360,
+   "priceNaira": 3500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312#",
+    "9",
+    "2"
+   ]
+  },
+  {
+   "label": "N5000 =30GB(Daily 1GB) 30Days",
+   "code": "*312*9*3#",
+   "path": [
+    "AlwaysOn Data"
+   ],
+   "dataText": "30GB",
+   "dataMb": 30720,
+   "priceNaira": 5000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312#",
+    "9",
+    "3"
+   ]
+  },
+  {
+   "label": "N7000 =45GB(Daily 1.5GB) 30Days",
+   "code": "*312*9*4#",
+   "path": [
+    "AlwaysOn Data"
+   ],
+   "dataText": "45GB",
+   "dataMb": 46080,
+   "priceNaira": 7000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312#",
+    "9",
+    "4"
+   ]
+  },
+  {
+   "label": "N500 =10mins +450MB 7days",
+   "code": "*312*10*1#",
+   "path": [
+    "Collabo Combo"
+   ],
+   "dataText": "450MB",
+   "dataMb": 450,
+   "priceNaira": 500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": [
+    "*312#",
+    "10",
+    "1"
+   ]
+  },
+  {
+   "label": "N1000 =20mins +1.25GB 7days",
+   "code": "*312*10*2#",
+   "path": [
+    "Collabo Combo"
+   ],
+   "dataText": "1.25GB",
+   "dataMb": 1280,
+   "priceNaira": 1000,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": [
+    "*312#",
+    "10",
+    "2"
+   ]
+  },
+  {
+   "label": "N1500 =30mins +1.85GB 14days",
+   "code": "*312*10*3#",
+   "path": [
+    "Collabo Combo"
+   ],
+   "dataText": "1.85GB",
+   "dataMb": 1894.4,
+   "priceNaira": 1500,
+   "validityText": "14 days",
+   "validityHours": 336,
+   "dialRoute": [
+    "*312#",
+    "10",
+    "3"
+   ]
+  },
+  {
+   "label": "N2000 =40mins +3GB 30days",
+   "code": "*312*10*4#",
+   "path": [
+    "Collabo Combo"
+   ],
+   "dataText": "3GB",
+   "dataMb": 3072,
+   "priceNaira": 2000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312#",
+    "10",
+    "4"
+   ]
+  },
+  {
+   "label": "N2500 =50mins +4GB 30days",
+   "code": "*312*10*5*6#",
+   "path": [
+    "Collabo Combo"
+   ],
+   "dataText": "4GB",
+   "dataMb": 4096,
+   "priceNaira": 2500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312#",
+    "10",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "label": "N3000 =60mins +7.5GB 30days",
+   "code": "*312*10*5*7#",
+   "path": [
+    "Collabo Combo"
+   ],
+   "dataText": "7.5GB",
+   "dataMb": 7680,
+   "priceNaira": 3000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312#",
+    "10",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "label": "N5000 =100mins +12.5GB 30days",
+   "code": "*312*10*5*8#",
+   "path": [
+    "Collabo Combo"
+   ],
+   "dataText": "12.5GB",
+   "dataMb": 12800,
+   "priceNaira": 5000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312#",
+    "10",
+    "5",
+    "8"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "code": "*312*1#",
+   "path": [
+    "Buy Data"
+   ],
+   "response": "1.Proceed ( Auto-Renew)\n2.Proceed (One-off)\n99.Back\n0.Exit",
+   "error": null,
+   "route": [
+    "*312#",
+    "1"
+   ]
+  },
+  {
+   "code": "*312*7#",
+   "path": [
+    "Magic Data Bundles"
+   ],
+   "response": "Magic Bundles with upto 200% Bonus Data.(Bonus within 15 mins)\n1.N1600=2.5GB +Bonus of 500MB to 7.5GB 30Days\n2.N3500 =8GB + Bonus 1GB to 12GB 30Days\n99.Back\n0.Exit",
+   "error": null,
+   "route": [
+    "*312#",
+    "7"
+   ]
+  },
+  {
+   "code": "*312*9#",
+   "path": [
+    "AlwaysOn Data"
+   ],
+   "response": "1.N2000 =6GB(Daily 410MB) 15Days\n2.N3500 =15GB(Daily 512MB) 30Days\n3.N5000 =30GB(Daily 1GB) 30Days\n4.N7000 =45GB(Daily 1.5GB) 30Days\n99.Back\n0.Exit",
+   "error": null,
+   "route": [
+    "*312#",
+    "9"
+   ]
+  },
+  {
+   "code": "*312*10#",
+   "path": [
+    "Collabo Combo"
+   ],
+   "response": "SuperValue Combo(Data +Mins) Plans\n1.N500 =10mins +450MB 7days\n2.N1000 =20mins +1.25GB 7days\n3.N1500 =30mins +1.85GB 14days\n4.N2000 =40mins +3GB 30days\n5.More\n99.Back\n0.Exit",
+   "error": null,
+   "route": [
+    "*312#",
+    "10"
+   ]
+  },
+  {
+   "code": "*312*10*5#",
+   "path": [
+    "Collabo Combo"
+   ],
+   "response": "6.N2500 =50mins +4GB 30days\n7.N3000 =60mins +7.5GB 30days\n8.N5000 =100mins +12.5GB 30days\n99.Back\n0.Exit",
+   "error": null,
+   "route": [
+    "*312#",
+    "10",
+    "5"
+   ]
+  }
+ ],
+ "requests": 0,
+ "note": null,
+ "live": [
+  "*777",
+  "*312*6",
+  "*312#",
+  "*777#"
+ ]
+}

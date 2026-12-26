@@ -1,0 +1,3249 @@
+{
+ "finishedAt": 1798291294382,
+ "plans": [
+  {
+   "label": "Enjoy 12GB for N3000",
+   "code": "*312*2#",
+   "path": [],
+   "dataText": "12GB",
+   "dataMb": 12288,
+   "priceNaira": 3000,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": [
+    "*312#",
+    "2"
+   ]
+  },
+  {
+   "label": "6.75GB for N3,000",
+   "code": "*312*3#",
+   "path": [],
+   "dataText": "6.75GB",
+   "dataMb": 6912,
+   "priceNaira": 3000,
+   "validityText": null,
+   "validityHours": null,
+   "dialRoute": [
+    "*312#",
+    "3"
+   ]
+  },
+  {
+   "label": "N6000 = 18GB",
+   "code": "*312*4#",
+   "path": [],
+   "dataText": "18GB",
+   "dataMb": 18432,
+   "priceNaira": 6000,
+   "validityText": "2 weeks",
+   "validityHours": 336,
+   "dialRoute": [
+    "*312#",
+    "4"
+   ]
+  },
+  {
+   "label": "N4500 = 12.5GB",
+   "code": "*312*5#",
+   "path": [],
+   "dataText": "12.5GB",
+   "dataMb": 12800,
+   "priceNaira": 4500,
+   "validityText": "2 weeks",
+   "validityHours": 336,
+   "dialRoute": [
+    "*312#",
+    "5"
+   ]
+  },
+  {
+   "label": "Get 10.5GB for N3,500",
+   "code": "*121*1*1#",
+   "path": [
+    "TopDeal4ME"
+   ],
+   "dataText": "10.5GB",
+   "dataMb": 10752,
+   "priceNaira": 3500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "Get 24.75GB + 10 voice mins for N6,500",
+   "code": "*121*2*1#",
+   "path": [
+    "Data4ME"
+   ],
+   "dataText": "24.75GB",
+   "dataMb": 25344,
+   "priceNaira": 6500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "Enjoy 18.75GB for N5,500",
+   "code": "*121*2*2#",
+   "path": [
+    "Data4ME"
+   ],
+   "dataText": "18.75GB",
+   "dataMb": 19200,
+   "priceNaira": 5500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "N100 = 110MB",
+   "code": "*312*1*1*1#",
+   "path": [
+    "Data plans/Others",
+    "Daily"
+   ],
+   "dataText": "110MB",
+   "dataMb": 110,
+   "priceNaira": 100,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": null
+  },
+  {
+   "label": "N200 = 250MB",
+   "code": "*312*1*1*2#",
+   "path": [
+    "Data plans/Others",
+    "Daily"
+   ],
+   "dataText": "250MB",
+   "dataMb": 250,
+   "priceNaira": 200,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": null
+  },
+  {
+   "label": "N350 = 500MB",
+   "code": "*312*1*1*3#",
+   "path": [
+    "Data plans/Others",
+    "Daily"
+   ],
+   "dataText": "500MB",
+   "dataMb": 500,
+   "priceNaira": 350,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": null
+  },
+  {
+   "label": "N500 = 1GB",
+   "code": "*312*1*1*4#",
+   "path": [
+    "Data plans/Others",
+    "Daily"
+   ],
+   "dataText": "1GB",
+   "dataMb": 1024,
+   "priceNaira": 500,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": null
+  },
+  {
+   "label": "N750 = 2.5GB",
+   "code": "*312*1*1*5#",
+   "path": [
+    "Data plans/Others",
+    "Daily"
+   ],
+   "dataText": "2.5GB",
+   "dataMb": 2560,
+   "priceNaira": 750,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": null
+  },
+  {
+   "label": "N1000 = 3.5GB",
+   "code": "*312*1*1*6#",
+   "path": [
+    "Data plans/Others",
+    "Daily"
+   ],
+   "dataText": "3.5GB",
+   "dataMb": 3584,
+   "priceNaira": 1000,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": null
+  },
+  {
+   "label": "N25 = 20MB WhatsApp",
+   "code": "*312*1*1*7#",
+   "path": [
+    "Data plans/Others",
+    "Daily"
+   ],
+   "dataText": "20MB",
+   "dataMb": 20,
+   "priceNaira": 25,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": null
+  },
+  {
+   "label": "N600 = 1.5GB",
+   "code": "*312*1*2*1#",
+   "path": [
+    "Data plans/Others",
+    "2-3 Days"
+   ],
+   "dataText": "1.5GB",
+   "dataMb": 1536,
+   "priceNaira": 600,
+   "validityText": "3 days",
+   "validityHours": 72,
+   "dialRoute": null
+  },
+  {
+   "label": "N750 = 2GB",
+   "code": "*312*1*2*2#",
+   "path": [
+    "Data plans/Others",
+    "2-3 Days"
+   ],
+   "dataText": "2GB",
+   "dataMb": 2048,
+   "priceNaira": 750,
+   "validityText": "3 days",
+   "validityHours": 72,
+   "dialRoute": null
+  },
+  {
+   "label": "N900 = 2.5GB",
+   "code": "*312*1*2*3#",
+   "path": [
+    "Data plans/Others",
+    "2-3 Days"
+   ],
+   "dataText": "2.5GB",
+   "dataMb": 2560,
+   "priceNaira": 900,
+   "validityText": "3 days",
+   "validityHours": 72,
+   "dialRoute": null
+  },
+  {
+   "label": "N1,000 = 3.2GB",
+   "code": "*312*1*2*4#",
+   "path": [
+    "Data plans/Others",
+    "2-3 Days"
+   ],
+   "dataText": "3.2GB",
+   "dataMb": 3276.8,
+   "priceNaira": 1000,
+   "validityText": "3 days",
+   "validityHours": 72,
+   "dialRoute": null
+  },
+  {
+   "label": "N1200 = 4GB",
+   "code": "*312*1*2*5#",
+   "path": [
+    "Data plans/Others",
+    "2-3 Days"
+   ],
+   "dataText": "4GB",
+   "dataMb": 4096,
+   "priceNaira": 1200,
+   "validityText": "3 days",
+   "validityHours": 72,
+   "dialRoute": null
+  },
+  {
+   "label": "N1500 = 5.5GB",
+   "code": "*312*1*2*6#",
+   "path": [
+    "Data plans/Others",
+    "2-3 Days"
+   ],
+   "dataText": "5.5GB",
+   "dataMb": 5632,
+   "priceNaira": 1500,
+   "validityText": "3 days",
+   "validityHours": 72,
+   "dialRoute": null
+  },
+  {
+   "label": "N1,800 = 7GB",
+   "code": "*312*1*2*7#",
+   "path": [
+    "Data plans/Others",
+    "2-3 Days"
+   ],
+   "dataText": "7GB",
+   "dataMb": 7168,
+   "priceNaira": 1800,
+   "validityText": "3 days",
+   "validityHours": 72,
+   "dialRoute": null
+  },
+  {
+   "label": "N500 = 500MB",
+   "code": "*312*1*3*1#",
+   "path": [
+    "Data plans/Others",
+    "Weekly"
+   ],
+   "dataText": "500MB",
+   "dataMb": 500,
+   "priceNaira": 500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N500 = 600MB+2mins",
+   "code": "*312*1*3*2#",
+   "path": [
+    "Data plans/Others",
+    "Weekly"
+   ],
+   "dataText": "600MB",
+   "dataMb": 600,
+   "priceNaira": 500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N800 = 1GB",
+   "code": "*312*1*3*3#",
+   "path": [
+    "Data plans/Others",
+    "Weekly"
+   ],
+   "dataText": "1GB",
+   "dataMb": 1024,
+   "priceNaira": 800,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N1,000 = 1.5GB",
+   "code": "*312*1*3*4#",
+   "path": [
+    "Data plans/Others",
+    "Weekly"
+   ],
+   "dataText": "1.5GB",
+   "dataMb": 1536,
+   "priceNaira": 1000,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N1,500 = 3.5GB",
+   "code": "*312*1*3*5#",
+   "path": [
+    "Data plans/Others",
+    "Weekly"
+   ],
+   "dataText": "3.5GB",
+   "dataMb": 3584,
+   "priceNaira": 1500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N2,500 = 6GB",
+   "code": "*312*1*3*6#",
+   "path": [
+    "Data plans/Others",
+    "Weekly"
+   ],
+   "dataText": "6GB",
+   "dataMb": 6144,
+   "priceNaira": 2500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N3,500 = 11GB",
+   "code": "*312*1*3*7#",
+   "path": [
+    "Data plans/Others",
+    "Weekly"
+   ],
+   "dataText": "11GB",
+   "dataMb": 11264,
+   "priceNaira": 3500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N4,000 = 15GB",
+   "code": "*312*1*3*8#",
+   "path": [
+    "Data plans/Others",
+    "Weekly"
+   ],
+   "dataText": "15GB",
+   "dataMb": 15360,
+   "priceNaira": 4000,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N5,000 = 20GB",
+   "code": "*312*1*3*9#",
+   "path": [
+    "Data plans/Others",
+    "Weekly"
+   ],
+   "dataText": "20GB",
+   "dataMb": 20480,
+   "priceNaira": 5000,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N4,500 = 12.5GB",
+   "code": "*312*1*4*1#",
+   "path": [
+    "Data plans/Others",
+    "2-Weeks"
+   ],
+   "dataText": "12.5GB",
+   "dataMb": 12800,
+   "priceNaira": 4500,
+   "validityText": "2 weeks",
+   "validityHours": 336,
+   "dialRoute": null
+  },
+  {
+   "label": "N6,000 = 18GB",
+   "code": "*312*1*4*2#",
+   "path": [
+    "Data plans/Others",
+    "2-Weeks"
+   ],
+   "dataText": "18GB",
+   "dataMb": 18432,
+   "priceNaira": 6000,
+   "validityText": "2 weeks",
+   "validityHours": 336,
+   "dialRoute": null
+  },
+  {
+   "label": "N8,000 = 28GB",
+   "code": "*312*1*4*3#",
+   "path": [
+    "Data plans/Others",
+    "2-Weeks"
+   ],
+   "dataText": "28GB",
+   "dataMb": 28672,
+   "priceNaira": 8000,
+   "validityText": "2 weeks",
+   "validityHours": 336,
+   "dialRoute": null
+  },
+  {
+   "label": "N10,000 = 40GB",
+   "code": "*312*1*4*4#",
+   "path": [
+    "Data plans/Others",
+    "2-Weeks"
+   ],
+   "dataText": "40GB",
+   "dataMb": 40960,
+   "priceNaira": 10000,
+   "validityText": "2 weeks",
+   "validityHours": 336,
+   "dialRoute": null
+  },
+  {
+   "label": "N1,500 = 1.8GB+6mins",
+   "code": "*312*1*5*1#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "1.8GB",
+   "dataMb": 1843.2,
+   "priceNaira": 1500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "N2,000 = 2.7GB+2GB",
+   "code": "*312*1*5*2#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "2.7GB",
+   "dataMb": 2764.8,
+   "priceNaira": 2000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "N2,500 = 3.5GB+2GB",
+   "code": "*312*1*5*3#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "3.5GB",
+   "dataMb": 3584,
+   "priceNaira": 2500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "N3,000 = 6.75GB",
+   "code": "*312*1*5*4#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "6.75GB",
+   "dataMb": 6912,
+   "priceNaira": 3000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "N3,500 = 7GB+2GB",
+   "code": "*312*1*5*5#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "7GB",
+   "dataMb": 7168,
+   "priceNaira": 3500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "N4,500 = 10GB+2GB",
+   "code": "*312*1*5*6#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "10GB",
+   "dataMb": 10240,
+   "priceNaira": 4500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "N5,000 = 14.5GB",
+   "code": "*312*1*5*7#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "14.5GB",
+   "dataMb": 14848,
+   "priceNaira": 5000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "N25,000 = 90GB\\60Days",
+   "code": "*312*1*6*1#",
+   "path": [
+    "Data plans/Others",
+    "2months +"
+   ],
+   "dataText": "90GB",
+   "dataMb": 92160,
+   "priceNaira": 25000,
+   "validityText": "60 days",
+   "validityHours": 1440,
+   "dialRoute": null
+  },
+  {
+   "label": "N40,000 = 150GB\\60Days",
+   "code": "*312*1*6*2#",
+   "path": [
+    "Data plans/Others",
+    "2months +"
+   ],
+   "dataText": "150GB",
+   "dataMb": 153600,
+   "priceNaira": 40000,
+   "validityText": "60 days",
+   "validityHours": 1440,
+   "dialRoute": null
+  },
+  {
+   "label": "N90,000 = 480GB\\90Days",
+   "code": "*312*1*6*3#",
+   "path": [
+    "Data plans/Others",
+    "2months +"
+   ],
+   "dataText": "480GB",
+   "dataMb": 491520,
+   "priceNaira": 90000,
+   "validityText": "90 days",
+   "validityHours": 2160,
+   "dialRoute": null
+  },
+  {
+   "label": "N125,000 = 800GB\\365Days",
+   "code": "*312*1*6*4#",
+   "path": [
+    "Data plans/Others",
+    "2months +"
+   ],
+   "dataText": "800GB",
+   "dataMb": 819200,
+   "priceNaira": 125000,
+   "validityText": "365 days",
+   "validityHours": 8760,
+   "dialRoute": null
+  },
+  {
+   "label": "N500 for 1GB",
+   "code": "*312*1*9*1#",
+   "path": [
+    "Data plans/Others",
+    "Binge Bundles"
+   ],
+   "dataText": "1GB",
+   "dataMb": 1024,
+   "priceNaira": 500,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": null
+  },
+  {
+   "label": "N600 for 1.5GB",
+   "code": "*312*1*9*2#",
+   "path": [
+    "Data plans/Others",
+    "Binge Bundles"
+   ],
+   "dataText": "1.5GB",
+   "dataMb": 1536,
+   "priceNaira": 600,
+   "validityText": null,
+   "validityHours": null,
+   "dialRoute": null
+  },
+  {
+   "label": "N900 for 2.5GB",
+   "code": "*312*1*9*3#",
+   "path": [
+    "Data plans/Others",
+    "Binge Bundles"
+   ],
+   "dataText": "2.5GB",
+   "dataMb": 2560,
+   "priceNaira": 900,
+   "validityText": "2 days",
+   "validityHours": 48,
+   "dialRoute": null
+  },
+  {
+   "label": "N1,000 for 3.2GB",
+   "code": "*312*1*9*4#",
+   "path": [
+    "Data plans/Others",
+    "Binge Bundles"
+   ],
+   "dataText": "3.2GB",
+   "dataMb": 3276.8,
+   "priceNaira": 1000,
+   "validityText": "2 days",
+   "validityHours": 48,
+   "dialRoute": null
+  },
+  {
+   "label": "N2,500 for 6GB",
+   "code": "*312*1*9*5#",
+   "path": [
+    "Data plans/Others",
+    "Binge Bundles"
+   ],
+   "dataText": "6GB",
+   "dataMb": 6144,
+   "priceNaira": 2500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "N3,500 for 11GB",
+   "code": "*312*1*9*6#",
+   "path": [
+    "Data plans/Others",
+    "Binge Bundles"
+   ],
+   "dataText": "11GB",
+   "dataMb": 11264,
+   "priceNaira": 3500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "Gamers Lite 25GB",
+   "code": "*312*1*10*1#",
+   "path": [
+    "Data plans/Others",
+    "Gaming Bundles"
+   ],
+   "dataText": "25GB",
+   "dataMb": 25600,
+   "priceNaira": 5000,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "Gamers Premium 110GB",
+   "code": "*312*1*10*2#",
+   "path": [
+    "Data plans/Others",
+    "Gaming Bundles"
+   ],
+   "dataText": "110GB",
+   "dataMb": 112640,
+   "priceNaira": 20000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "Enjoy 5GB for N1000",
+   "code": "*121*4*1*1#",
+   "path": [
+    "Smart Data",
+    "1 Day Offer"
+   ],
+   "dataText": "5GB",
+   "dataMb": 5120,
+   "priceNaira": 1000,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": [
+    "*121#",
+    "4",
+    "1",
+    "1"
+   ]
+  },
+  {
+   "label": "Enjoy 2.5GB for N600",
+   "code": "*121*4*1*2#",
+   "path": [
+    "Smart Data",
+    "1 Day Offer"
+   ],
+   "dataText": "2.5GB",
+   "dataMb": 2560,
+   "priceNaira": 600,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": [
+    "*121#",
+    "4",
+    "1",
+    "2"
+   ]
+  },
+  {
+   "label": "Enjoy 12GB for N3000",
+   "code": "*121*4*2*1#",
+   "path": [
+    "Smart Data",
+    "7 Days Offer"
+   ],
+   "dataText": "12GB",
+   "dataMb": 12288,
+   "priceNaira": 3000,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": [
+    "*121#",
+    "4",
+    "2",
+    "1"
+   ]
+  },
+  {
+   "label": "Enjoy 14GB for N3500",
+   "code": "*121*4*2*2#",
+   "path": [
+    "Smart Data",
+    "7 Days Offer"
+   ],
+   "dataText": "14GB",
+   "dataMb": 14336,
+   "priceNaira": 3500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": [
+    "*121#",
+    "4",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "label": "Enjoy 18GB for N4500",
+   "code": "*121*4*2*3#",
+   "path": [
+    "Smart Data",
+    "7 Days Offer"
+   ],
+   "dataText": "18GB",
+   "dataMb": 18432,
+   "priceNaira": 4500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": [
+    "*121#",
+    "4",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "label": "Enjoy 55GB for N13000",
+   "code": "*121*4*3*1#",
+   "path": [
+    "Smart Data",
+    "14 Days Offer"
+   ],
+   "dataText": "55GB",
+   "dataMb": 56320,
+   "priceNaira": 13000,
+   "validityText": "14 days",
+   "validityHours": 336,
+   "dialRoute": [
+    "*121#",
+    "4",
+    "3",
+    "1"
+   ]
+  },
+  {
+   "label": "Enjoy 25GB for N4500",
+   "code": "*121*4*3*2#",
+   "path": [
+    "Smart Data",
+    "14 Days Offer"
+   ],
+   "dataText": "25GB",
+   "dataMb": 25600,
+   "priceNaira": 4500,
+   "validityText": "14 days",
+   "validityHours": 336,
+   "dialRoute": [
+    "*121#",
+    "4",
+    "3",
+    "2"
+   ]
+  },
+  {
+   "label": "Enjoy 32GB for N8000",
+   "code": "*121*4*3*3#",
+   "path": [
+    "Smart Data",
+    "14 Days Offer"
+   ],
+   "dataText": "32GB",
+   "dataMb": 32768,
+   "priceNaira": 8000,
+   "validityText": "14 days",
+   "validityHours": 336,
+   "dialRoute": [
+    "*121#",
+    "4",
+    "3",
+    "3"
+   ]
+  },
+  {
+   "label": "Enjoy 31GB for N7500",
+   "code": "*121*4*4*1#",
+   "path": [
+    "Smart Data",
+    "30 Days Offer"
+   ],
+   "dataText": "31GB",
+   "dataMb": 31744,
+   "priceNaira": 7500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*121#",
+    "4",
+    "4",
+    "1"
+   ]
+  },
+  {
+   "label": "Enjoy 39GB for N9000",
+   "code": "*121*4*4*2#",
+   "path": [
+    "Smart Data",
+    "30 Days Offer"
+   ],
+   "dataText": "39GB",
+   "dataMb": 39936,
+   "priceNaira": 9000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*121#",
+    "4",
+    "4",
+    "2"
+   ]
+  },
+  {
+   "label": "Enjoy 50GB for N12000",
+   "code": "*121*4*4*3#",
+   "path": [
+    "Smart Data",
+    "30 Days Offer"
+   ],
+   "dataText": "50GB",
+   "dataMb": 51200,
+   "priceNaira": 12000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*121#",
+    "4",
+    "4",
+    "3"
+   ]
+  },
+  {
+   "label": "N5,500 = 12.5GB+2GB",
+   "code": "*312*1*5*99*8#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "12.5GB",
+   "dataMb": 12800,
+   "priceNaira": 5500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1*5#",
+    "99",
+    "8"
+   ]
+  },
+  {
+   "label": "N5,500 = 12.5GB+36mins",
+   "code": "*312*1*5*99*9#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "12.5GB",
+   "dataMb": 12800,
+   "priceNaira": 5500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1*5#",
+    "99",
+    "9"
+   ]
+  },
+  {
+   "label": "N6,500 = 16.5GB+2GB",
+   "code": "*312*1*5*99*10#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "16.5GB",
+   "dataMb": 16896,
+   "priceNaira": 6500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1*5#",
+    "99",
+    "10"
+   ]
+  },
+  {
+   "label": "N7,500 = 20GB+4GB",
+   "code": "*312*1*5*99*11#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "20GB",
+   "dataMb": 20480,
+   "priceNaira": 7500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1*5#",
+    "99",
+    "11"
+   ]
+  },
+  {
+   "label": "N9,000 = 25GB+4GB",
+   "code": "*312*1*5*99*12#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "25GB",
+   "dataMb": 25600,
+   "priceNaira": 9000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1*5#",
+    "99",
+    "12"
+   ]
+  },
+  {
+   "label": "N11,000 = 36GB",
+   "code": "*312*1*5*99*13#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "36GB",
+   "dataMb": 36864,
+   "priceNaira": 11000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1*5#",
+    "99",
+    "13"
+   ]
+  },
+  {
+   "label": "Daily @ N25 for 20MB",
+   "code": "*312*1*7*1*1#",
+   "path": [
+    "Data plans/Others",
+    "Social Bundles",
+    "WhatsApp"
+   ],
+   "dataText": "20MB",
+   "dataMb": 20,
+   "priceNaira": 25,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": null
+  },
+  {
+   "label": "N400 for 2GB/7 days",
+   "code": "*312*1*7*4*1#",
+   "path": [
+    "Data plans/Others",
+    "Social Bundles",
+    "TikTok"
+   ],
+   "dataText": "2GB",
+   "dataMb": 2048,
+   "priceNaira": 400,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": null
+  },
+  {
+   "label": "Monthly @ N450 for 1.2GB",
+   "code": "*312*1*7*5*1#",
+   "path": [
+    "Data plans/Others",
+    "Social Bundles",
+    "All Social Bundles"
+   ],
+   "dataText": "1.2GB",
+   "dataMb": 1228.8,
+   "priceNaira": 450,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1*7#",
+    "5",
+    "1"
+   ]
+  },
+  {
+   "label": "N500 - 600MB+2mins+2 SMS. Valid 7days",
+   "code": "*312*1*99*11*1#",
+   "path": [
+    "Data plans/Others",
+    "Hot Deals"
+   ],
+   "dataText": "600MB",
+   "dataMb": 600,
+   "priceNaira": 500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "11",
+    "1"
+   ]
+  },
+  {
+   "label": "N1,500 - 1.8GB+6mins+5 SMS. Valid 30days",
+   "code": "*312*1*99*11*2#",
+   "path": [
+    "Data plans/Others",
+    "Hot Deals"
+   ],
+   "dataText": "1.8GB",
+   "dataMb": 1843.2,
+   "priceNaira": 1500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "11",
+    "2"
+   ]
+  },
+  {
+   "label": "N3,000 - 5.5GB+8mins+7 SMS. Valid 30days",
+   "code": "*312*1*99*11*3#",
+   "path": [
+    "Data plans/Others",
+    "Hot Deals"
+   ],
+   "dataText": "5.5GB",
+   "dataMb": 5632,
+   "priceNaira": 3000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "11",
+    "3"
+   ]
+  },
+  {
+   "label": "N5,500 for 18.6GB/ 30 Days",
+   "code": "*312*1*99*13*1#",
+   "path": [
+    "Data plans/Others",
+    "Always ON"
+   ],
+   "dataText": "18.6GB",
+   "dataMb": 19046.4,
+   "priceNaira": 5500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "13",
+    "1"
+   ]
+  },
+  {
+   "label": "N9000 for 45GB/ 30 Days",
+   "code": "*312*1*99*13*2#",
+   "path": [
+    "Data plans/Others",
+    "Always ON"
+   ],
+   "dataText": "45GB",
+   "dataMb": 46080,
+   "priceNaira": 9000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "13",
+    "2"
+   ]
+  },
+  {
+   "label": "N16,000 = 65GB",
+   "code": "*312*1*5*99*99*14#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "65GB",
+   "dataMb": 66560,
+   "priceNaira": 16000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1*5#",
+    "99",
+    "99",
+    "14"
+   ]
+  },
+  {
+   "label": "N18,000 = 75GB",
+   "code": "*312*1*5*99*99*15#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "75GB",
+   "dataMb": 76800,
+   "priceNaira": 18000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1*5#",
+    "99",
+    "99",
+    "15"
+   ]
+  },
+  {
+   "label": "N35,000 = 165GB",
+   "code": "*312*1*5*99*99*16#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "165GB",
+   "dataMb": 168960,
+   "priceNaira": 35000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1*5#",
+    "99",
+    "99",
+    "16"
+   ]
+  },
+  {
+   "label": "N55,000 = 250GB",
+   "code": "*312*1*5*99*99*17#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "dataText": "250GB",
+   "dataMb": 256000,
+   "priceNaira": 55000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1*5#",
+    "99",
+    "99",
+    "17"
+   ]
+  },
+  {
+   "label": "N800 for 1GB",
+   "code": "*312*1*99*15*1*1#",
+   "path": [
+    "Data plans/Others",
+    "Youtube",
+    "Weekly Plan"
+   ],
+   "dataText": "1GB",
+   "dataMb": 1024,
+   "priceNaira": 800,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "15",
+    "1",
+    "1"
+   ]
+  },
+  {
+   "label": "N1,000 for 1.5GB",
+   "code": "*312*1*99*15*1*2#",
+   "path": [
+    "Data plans/Others",
+    "Youtube",
+    "Weekly Plan"
+   ],
+   "dataText": "1.5GB",
+   "dataMb": 1536,
+   "priceNaira": 1000,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "15",
+    "1",
+    "2"
+   ]
+  },
+  {
+   "label": "N500 for 500MB",
+   "code": "*312*1*99*15*1*3#",
+   "path": [
+    "Data plans/Others",
+    "Youtube",
+    "Weekly Plan"
+   ],
+   "dataText": "500MB",
+   "dataMb": 500,
+   "priceNaira": 500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "15",
+    "1",
+    "3"
+   ]
+  },
+  {
+   "label": "N1,500 for 2GB",
+   "code": "*312*1*99*15*2*1#",
+   "path": [
+    "Data plans/Others",
+    "Youtube",
+    "Monthly Plan"
+   ],
+   "dataText": "2GB",
+   "dataMb": 2048,
+   "priceNaira": 1500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "15",
+    "2",
+    "1"
+   ]
+  },
+  {
+   "label": "N2,500 for 3.5GB",
+   "code": "*312*1*99*15*2*3#",
+   "path": [
+    "Data plans/Others",
+    "Youtube",
+    "Monthly Plan"
+   ],
+   "dataText": "3.5GB",
+   "dataMb": 3584,
+   "priceNaira": 2500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "15",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "label": "N3,500 for 7GB",
+   "code": "*312*1*99*15*2*4#",
+   "path": [
+    "Data plans/Others",
+    "Youtube",
+    "Monthly Plan"
+   ],
+   "dataText": "7GB",
+   "dataMb": 7168,
+   "priceNaira": 3500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "15",
+    "2",
+    "4"
+   ]
+  },
+  {
+   "label": "N4,500 for 10GB",
+   "code": "*312*1*99*15*2*5#",
+   "path": [
+    "Data plans/Others",
+    "Youtube",
+    "Monthly Plan"
+   ],
+   "dataText": "10GB",
+   "dataMb": 10240,
+   "priceNaira": 4500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "15",
+    "2",
+    "5"
+   ]
+  },
+  {
+   "label": "N5,500 for 12.5GB",
+   "code": "*312*1*99*15*2*6#",
+   "path": [
+    "Data plans/Others",
+    "Youtube",
+    "Monthly Plan"
+   ],
+   "dataText": "12.5GB",
+   "dataMb": 12800,
+   "priceNaira": 5500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "15",
+    "2",
+    "6"
+   ]
+  },
+  {
+   "label": "N6,500 for 16.5GB",
+   "code": "*312*1*99*15*2*99*7#",
+   "path": [
+    "Data plans/Others",
+    "Youtube",
+    "Monthly Plan"
+   ],
+   "dataText": "16.5GB",
+   "dataMb": 16896,
+   "priceNaira": 6500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "15",
+    "2",
+    "99",
+    "7"
+   ]
+  },
+  {
+   "label": "N7,500 for 20GB",
+   "code": "*312*1*99*15*2*99*8#",
+   "path": [
+    "Data plans/Others",
+    "Youtube",
+    "Monthly Plan"
+   ],
+   "dataText": "20GB",
+   "dataMb": 20480,
+   "priceNaira": 7500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*1#",
+    "99",
+    "15",
+    "2",
+    "99",
+    "8"
+   ]
+  },
+  {
+   "label": "Unlimited Plans",
+   "code": "*312*4*2*2#",
+   "path": [
+    "Menu *312*4#",
+    "Broadband Bundles"
+   ],
+   "dataText": "Unlimited",
+   "dataMb": -1,
+   "priceNaira": null,
+   "validityText": null,
+   "validityHours": null,
+   "dialRoute": [
+    "*312*4#",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "label": "250GB @ N43,000",
+   "code": "*312*4*3*1*1#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Basic Plan (Indoor)"
+   ],
+   "dataText": "250GB",
+   "dataMb": 256000,
+   "priceNaira": 43000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*4#",
+    "3",
+    "1",
+    "1"
+   ]
+  },
+  {
+   "label": "300GB @ N49,000",
+   "code": "*312*4*3*1*2#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Basic Plan (Indoor)"
+   ],
+   "dataText": "300GB",
+   "dataMb": 307200,
+   "priceNaira": 49000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*4#",
+    "3",
+    "1",
+    "2"
+   ]
+  },
+  {
+   "label": "500GB @ N58,000",
+   "code": "*312*4*3*1*3#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Basic Plan (Indoor)"
+   ],
+   "dataText": "500GB",
+   "dataMb": 512000,
+   "priceNaira": 58000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*4#",
+    "3",
+    "1",
+    "3"
+   ]
+  },
+  {
+   "label": "250GB @ N46,000",
+   "code": "*312*4*3*2*1#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Advanced Plan (Indoor_512 users)"
+   ],
+   "dataText": "250GB",
+   "dataMb": 256000,
+   "priceNaira": 46000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*4#",
+    "3",
+    "2",
+    "1"
+   ]
+  },
+  {
+   "label": "300GB @ N52,000",
+   "code": "*312*4*3*2*2#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Advanced Plan (Indoor_512 users)"
+   ],
+   "dataText": "300GB",
+   "dataMb": 307200,
+   "priceNaira": 52000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*4#",
+    "3",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "label": "500GB @ N61,000",
+   "code": "*312*4*3*2*3#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Advanced Plan (Indoor_512 users)"
+   ],
+   "dataText": "500GB",
+   "dataMb": 512000,
+   "priceNaira": 61000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*4#",
+    "3",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "label": "250GB @ N48,000",
+   "code": "*312*4*3*3*1#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Advanced Plan (Outdoor_256 users)"
+   ],
+   "dataText": "250GB",
+   "dataMb": 256000,
+   "priceNaira": 48000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*4#",
+    "3",
+    "3",
+    "1"
+   ]
+  },
+  {
+   "label": "300GB @ N54,000",
+   "code": "*312*4*3*3*2#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Advanced Plan (Outdoor_256 users)"
+   ],
+   "dataText": "300GB",
+   "dataMb": 307200,
+   "priceNaira": 54000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*4#",
+    "3",
+    "3",
+    "2"
+   ]
+  },
+  {
+   "label": "12GB @ N4,000",
+   "code": "*312*4*3*4*1#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Top-up Plan"
+   ],
+   "dataText": "12GB",
+   "dataMb": 12288,
+   "priceNaira": 4000,
+   "validityText": null,
+   "validityHours": null,
+   "dialRoute": [
+    "*312*4#",
+    "3",
+    "4",
+    "1"
+   ]
+  },
+  {
+   "label": "30GB @ N8,000",
+   "code": "*312*4*3*4*2#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Top-up Plan"
+   ],
+   "dataText": "30GB",
+   "dataMb": 30720,
+   "priceNaira": 8000,
+   "validityText": null,
+   "validityHours": null,
+   "dialRoute": [
+    "*312*4#",
+    "3",
+    "4",
+    "2"
+   ]
+  },
+  {
+   "label": "30GB Monthly Broadband Plan @N9,000",
+   "code": "*312*4*2*1*1*1#",
+   "path": [
+    "Menu *312*4#",
+    "Broadband Bundles",
+    "Capped Plans",
+    "Monthly Bundles"
+   ],
+   "dataText": "30GB",
+   "dataMb": 30720,
+   "priceNaira": 9000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*4#",
+    "2",
+    "1",
+    "1",
+    "1"
+   ]
+  },
+  {
+   "label": "60GB Monthly Broadband Plan @N14,500",
+   "code": "*312*4*2*1*1*2#",
+   "path": [
+    "Menu *312*4#",
+    "Broadband Bundles",
+    "Capped Plans",
+    "Monthly Bundles"
+   ],
+   "dataText": "60GB",
+   "dataMb": 61440,
+   "priceNaira": 14500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*4#",
+    "2",
+    "1",
+    "1",
+    "2"
+   ]
+  },
+  {
+   "label": "120GB Monthly Broadband Plan @N24,000",
+   "code": "*312*4*2*1*1*3#",
+   "path": [
+    "Menu *312*4#",
+    "Broadband Bundles",
+    "Capped Plans",
+    "Monthly Bundles"
+   ],
+   "dataText": "120GB",
+   "dataMb": 122880,
+   "priceNaira": 24000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*4#",
+    "2",
+    "1",
+    "1",
+    "3"
+   ]
+  },
+  {
+   "label": "450GB 3-Month Broadband Plan @N75,000",
+   "code": "*312*4*2*1*2*1#",
+   "path": [
+    "Menu *312*4#",
+    "Broadband Bundles",
+    "Capped Plans",
+    "3 Months Bundle"
+   ],
+   "dataText": "450GB",
+   "dataMb": 460800,
+   "priceNaira": 75000,
+   "validityText": "3 months",
+   "validityHours": 2160,
+   "dialRoute": [
+    "*312*4#",
+    "2",
+    "1",
+    "2",
+    "1"
+   ]
+  },
+  {
+   "label": "1.5TB Yearly Broadband Plan @N225,000",
+   "code": "*312*4*2*1*3*1#",
+   "path": [
+    "Menu *312*4#",
+    "Broadband Bundles",
+    "Capped Plans",
+    "Yearly Bundle"
+   ],
+   "dataText": "1.5TB",
+   "dataMb": 1572864,
+   "priceNaira": 225000,
+   "validityText": "1 year",
+   "validityHours": 8760,
+   "dialRoute": [
+    "*312*4#",
+    "2",
+    "1",
+    "3",
+    "1"
+   ]
+  },
+  {
+   "label": "6.75GB at N3,000",
+   "code": "*312*5*3*1#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "Value Data"
+   ],
+   "dataText": "6.75GB",
+   "dataMb": 6912,
+   "priceNaira": 3000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "14.5GB at N5,000",
+   "code": "*312*5*3*2#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "Value Data"
+   ],
+   "dataText": "14.5GB",
+   "dataMb": 14848,
+   "priceNaira": 5000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "34GB at N10,000",
+   "code": "*312*5*3*3#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "Value Data"
+   ],
+   "dataText": "34GB",
+   "dataMb": 34816,
+   "priceNaira": 10000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": null
+  },
+  {
+   "label": "Buy XtraData500 @ N500 & get 600MB+2mins+2 SMS, valid for 7 days. To proceed, select:",
+   "code": "*312*5*1*1#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData",
+    "XtraData 500"
+   ],
+   "dataText": "600MB",
+   "dataMb": 600,
+   "priceNaira": 500,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": [
+    "*312*5*1#",
+    "1"
+   ]
+  },
+  {
+   "label": "Buy XtraData1500 @ N1500 & get 1.8GB+6mins+5 SMS, valid for 30 days. To proceed, select:",
+   "code": "*312*5*1*2#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData",
+    "XtraData 1500"
+   ],
+   "dataText": "1.8GB",
+   "dataMb": 1843.2,
+   "priceNaira": 1500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*5*1#",
+    "2"
+   ]
+  },
+  {
+   "label": "Buy XtraData3000 @ N3000 & get 5.5GB+8mins+7 SMS, valid for 30 days. To proceed, select:",
+   "code": "*312*5*1*3#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData",
+    "XtraData 3000"
+   ],
+   "dataText": "5.5GB",
+   "dataMb": 5632,
+   "priceNaira": 3000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*5*1#",
+    "3"
+   ]
+  },
+  {
+   "label": "Buy XtraData5500 @ N5500 & get 12.5GB+36mins+15 SMS, valid for 30 days. To proceed, select:",
+   "code": "*312*5*1*4#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData",
+    "XtraData 5500"
+   ],
+   "dataText": "12.5GB",
+   "dataMb": 12800,
+   "priceNaira": 5500,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*5*1#",
+    "4"
+   ]
+  },
+  {
+   "label": "Buy XtraData10000 @ N10000 & get 35GB+43.7mins, valid for 30 days. To proceed, select:",
+   "code": "*312*5*1*5#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData",
+    "XtraData 10000"
+   ],
+   "dataText": "35GB",
+   "dataMb": 35840,
+   "priceNaira": 10000,
+   "validityText": "30 days",
+   "validityHours": 720,
+   "dialRoute": [
+    "*312*5*1#",
+    "5"
+   ]
+  },
+  {
+   "label": "Get N250 Talk, 250MB Data, Audiomack, Callefeel & Sony one and Gameworld",
+   "code": "*312*5*99*5*1#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData+",
+    "XtraData+300"
+   ],
+   "dataText": "250MB",
+   "dataMb": 250,
+   "priceNaira": 250,
+   "validityText": null,
+   "validityHours": null,
+   "dialRoute": [
+    "*312*5#",
+    "99",
+    "5",
+    "1"
+   ]
+  },
+  {
+   "label": "Get N425 Talk, 600MB Data, Audiomack, Callefeel & Sony one and Gameworld",
+   "code": "*312*5*99*5*2#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData+",
+    "XtraData+500"
+   ],
+   "dataText": "600MB",
+   "dataMb": 600,
+   "priceNaira": 425,
+   "validityText": null,
+   "validityHours": null,
+   "dialRoute": [
+    "*312*5#",
+    "99",
+    "5",
+    "2"
+   ]
+  },
+  {
+   "label": "Get N4,500 Talk, 13GB Data, uduX, Callefeel & Sony one and Gameworld",
+   "code": "*312*5*99*5*3#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData+",
+    "XtraData+5000"
+   ],
+   "dataText": "13GB",
+   "dataMb": 13312,
+   "priceNaira": 4500,
+   "validityText": null,
+   "validityHours": null,
+   "dialRoute": [
+    "*312*5#",
+    "99",
+    "5",
+    "3"
+   ]
+  },
+  {
+   "label": "1.2GB+1hr(YT/IG/TT) @N750",
+   "code": "*406*2#",
+   "path": [],
+   "dataText": "1.2GB",
+   "dataMb": 1228.8,
+   "priceNaira": 750,
+   "validityText": "1 hr",
+   "validityHours": 1,
+   "dialRoute": null
+  },
+  {
+   "label": "500MB MTN X Nightlife @N75",
+   "code": "*406*3*1#",
+   "path": [
+    "Nightlife Bundles"
+   ],
+   "dataText": "500MB",
+   "dataMb": 500,
+   "priceNaira": 75,
+   "validityText": null,
+   "validityHours": null,
+   "dialRoute": [
+    "*406#",
+    "3",
+    "1"
+   ]
+  },
+  {
+   "label": "1GB MTN X Stream Bundle at N300. Valid 3 days",
+   "code": "*406*4*1#",
+   "path": [
+    "MTN X Stream Bundle"
+   ],
+   "dataText": "1GB",
+   "dataMb": 1024,
+   "priceNaira": 300,
+   "validityText": "3 days",
+   "validityHours": 72,
+   "dialRoute": [
+    "*406#",
+    "4",
+    "1"
+   ]
+  },
+  {
+   "label": "Daily @ N25 for 20MB",
+   "code": "*406*5*1*1#",
+   "path": [
+    "Goodybag",
+    "WhatsApp"
+   ],
+   "dataText": "20MB",
+   "dataMb": 20,
+   "priceNaira": 25,
+   "validityText": "1 day",
+   "validityHours": 24,
+   "dialRoute": [
+    "*406#",
+    "5",
+    "1",
+    "1"
+   ]
+  },
+  {
+   "label": "N400 for 2GB/7 days",
+   "code": "*406*5*4*1#",
+   "path": [
+    "Goodybag",
+    "TikTok"
+   ],
+   "dataText": "2GB",
+   "dataMb": 2048,
+   "priceNaira": 400,
+   "validityText": "7 days",
+   "validityHours": 168,
+   "dialRoute": [
+    "*406#",
+    "5",
+    "4",
+    "1"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "code": "*312*1#",
+   "path": [
+    "Data plans/Others"
+   ],
+   "response": "Buy Data Plans\n1.Daily\n2.2-3 Days\n3.Weekly\n4.2-Weeks\n5.Monthly\n6.2months +\n7.Social Bundles\n8.Broadband\n9.Binge Bundles\n10.Gaming Bundles\n99.Next\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*1#",
+   "path": [
+    "Data plans/Others",
+    "Daily"
+   ],
+   "response": "1.N100 = 110MB\n2.N200 = 250MB\n3.N350 = 500MB\n4.N500 = 1GB\n5.N750 = 2.5GB\n6.N1000 = 3.5GB\n7.N25 = 20MB WhatsApp\n8.N50 Jolly Combo Offer\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*2#",
+   "path": [
+    "Data plans/Others",
+    "2-3 Days"
+   ],
+   "response": "1.N600 = 1.5GB\n2.N750 = 2GB\n3.N900 = 2.5GB\n4.N1,000 = 3.2GB\n5.N1200 = 4GB\n6.N1500 = 5.5GB\n7.N1,800 = 7GB\n8.N100 Jolly Combo Offer\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*3#",
+   "path": [
+    "Data plans/Others",
+    "Weekly"
+   ],
+   "response": "1.N500 = 500MB\n2.N500 = 600MB+2mins\n3.N800 = 1GB\n4.N1,000 = 1.5GB\n5.N1,500 = 3.5GB\n6.N2,500 = 6GB\n7.N3,500 = 11GB\n8.N4,000 = 15GB\n9.N5,000 = 20GB\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*4#",
+   "path": [
+    "Data plans/Others",
+    "2-Weeks"
+   ],
+   "response": "1.N4,500 = 12.5GB\n2.N6,000 = 18GB\n3.N8,000 = 28GB\n4.N10,000 = 40GB\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*5#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "response": "1.N1,500 = 1.8GB+6mins\n2.N2,000 = 2.7GB+2GB\n3.N2,500 = 3.5GB+2GB\n4.N3,000 = 6.75GB\n5.N3,500 = 7GB+2GB\n6.N4,500 = 10GB+2GB\n7.N5,000 = 14.5GB\n99.Next\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*6#",
+   "path": [
+    "Data plans/Others",
+    "2months +"
+   ],
+   "response": "2months +\n1.N25,000 = 90GB\\60Days\n2.N40,000 = 150GB\\60Days\n3.N90,000 = 480GB\\90Days\n4.N125,000 = 800GB\\365Days\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*7#",
+   "path": [
+    "Data plans/Others",
+    "Social Bundles"
+   ],
+   "response": "1.WhatsApp\n2.Facebook\n3.Instagram\n4.TikTok\n5.All Social Bundles\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*8#",
+   "path": [
+    "Data plans/Others",
+    "Broadband"
+   ],
+   "response": "1.Link Device\n2.Recharge Device\n3.Check Device Balance\n4.View & Unlink Device",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*9#",
+   "path": [
+    "Data plans/Others",
+    "Binge Bundles"
+   ],
+   "response": "1.N500 for 1GB\n2.N600 for 1.5GB\n3.N900 for 2.5GB\n4.N1,000 for 3.2GB\n5.N2,500 for 6GB\n6.N3,500 for 11GB\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*10#",
+   "path": [
+    "Data plans/Others",
+    "Gaming Bundles"
+   ],
+   "response": "Enjoy to access to top gaming sites\n1.Gamers Lite 25GB\n2.Gamers Premium 110GB\n3.About Gamer's bundle\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*99#",
+   "path": [
+    "Data plans/Others"
+   ],
+   "response": "11.Hot Deals\n12.Manage Data\n13.Always ON\n14.Family Share\n15.Youtube\n16.Apple Music Flexa\n0.Back",
+   "error": null,
+   "route": [
+    "*312*1#",
+    "99"
+   ]
+  },
+  {
+   "code": "*312*1*5*99#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "response": "8.N5,500 = 12.5GB+2GB\n9.N5,500 = 12.5GB+36mins\n10.N6,500 = 16.5GB+2GB\n11.N7,500 = 20GB+4GB\n12.N9,000 = 25GB+4GB\n13.N11,000 = 36GB\n99.Next\n0.Back",
+   "error": null,
+   "route": [
+    "*312*1*5#",
+    "99"
+   ]
+  },
+  {
+   "code": "*312*1*7*1#",
+   "path": [
+    "Data plans/Others",
+    "Social Bundles",
+    "WhatsApp"
+   ],
+   "response": "WhatsApp\n1.Daily @ N25 for 20MB\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*7*2#",
+   "path": [
+    "Data plans/Others",
+    "Social Bundles",
+    "Facebook"
+   ],
+   "response": "Facebook\n1.Daily @ N25 for 20MB\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*7*4#",
+   "path": [
+    "Data plans/Others",
+    "Social Bundles",
+    "TikTok"
+   ],
+   "response": "TikTok\n1.N400 for 2GB/7 days\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*7*5#",
+   "path": [
+    "Data plans/Others",
+    "Social Bundles",
+    "All Social Bundles"
+   ],
+   "response": "For use on all social apps\n1.Monthly @ N450 for 1.2GB\n0.Back",
+   "error": null,
+   "route": [
+    "*312*1*7#",
+    "5"
+   ]
+  },
+  {
+   "code": "*312*1*99*11#",
+   "path": [
+    "Data plans/Others",
+    "Hot Deals"
+   ],
+   "response": "New Xtravalue Plans\n1.N500 - 600MB+2mins+2 SMS. Valid 7days\n2.N1,500 - 1.8GB+6mins+5 SMS. Valid 30days\n3.N3,000 - 5.5GB+8mins+7 SMS. Valid 30days\n0.Back",
+   "error": null,
+   "route": [
+    "*312*1#",
+    "99",
+    "11"
+   ]
+  },
+  {
+   "code": "*312*1*99*12#",
+   "path": [
+    "Data plans/Others",
+    "Manage Data"
+   ],
+   "response": "Manage your Data Bundle\n1.View Active Data Bundle\n2.Opt in for Auto renewal\n3.Cancel Auto renewal\n4.Deal Zone Offers\n0.Back",
+   "error": null,
+   "route": [
+    "*312*1#",
+    "99",
+    "12"
+   ]
+  },
+  {
+   "code": "*312*1*99*13#",
+   "path": [
+    "Data plans/Others",
+    "Always ON"
+   ],
+   "response": "Always On Bundle\n1.N5,500 for 18.6GB/ 30 Days\n2.N9000 for 45GB/ 30 Days\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*1#",
+    "99",
+    "13"
+   ]
+  },
+  {
+   "code": "*312*1*99*15#",
+   "path": [
+    "Data plans/Others",
+    "Youtube"
+   ],
+   "response": "Buy & get data to stream YouTube at Night (12am to 5am).\n1.Weekly Plan\n2.Monthly Plan\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*1#",
+    "99",
+    "15"
+   ]
+  },
+  {
+   "code": "*312*1*5*99*99#",
+   "path": [
+    "Data plans/Others",
+    "Monthly"
+   ],
+   "response": "14.N16,000 = 65GB\n15.N18,000 = 75GB\n16.N35,000 = 165GB\n17.N55,000 = 250GB\n0.Back",
+   "error": null,
+   "route": [
+    "*312*1*5#",
+    "99",
+    "99"
+   ]
+  },
+  {
+   "code": "*312*1*99*15*1#",
+   "path": [
+    "Data plans/Others",
+    "Youtube",
+    "Weekly Plan"
+   ],
+   "response": "Weekly Plan\n1.N800 for 1GB\n2.N1,000 for 1.5GB\n3.N500 for 500MB\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*1#",
+    "99",
+    "15",
+    "1"
+   ]
+  },
+  {
+   "code": "*312*1*99*15*2#",
+   "path": [
+    "Data plans/Others",
+    "Youtube",
+    "Monthly Plan"
+   ],
+   "response": "Monthly Plan\n1.N1,500 for 2GB\n2.N1,500 for 2GB\n3.N2,500 for 3.5GB\n4.N3,500 for 7GB\n5.N4,500 for 10GB\n6.N5,500 for 12.5GB\n99.Next\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*1#",
+    "99",
+    "15",
+    "2"
+   ]
+  },
+  {
+   "code": "*312*1*99*15*2*99#",
+   "path": [
+    "Data plans/Others",
+    "Youtube",
+    "Monthly Plan"
+   ],
+   "response": "7.N6,500 for 16.5GB\n8.N7,500 for 20GB\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*1#",
+    "99",
+    "15",
+    "2",
+    "99"
+   ]
+  },
+  {
+   "code": "*312*3*1#",
+   "path": [
+    "Menu *312*3#",
+    "WhatsApp"
+   ],
+   "response": "WhatsApp\n1.Daily @ N25 for 20MB\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*3*2#",
+   "path": [
+    "Menu *312*3#",
+    "Facebook"
+   ],
+   "response": "Facebook\n1.Daily @ N25 for 20MB\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*3*3#",
+   "path": [
+    "Menu *312*3#",
+    "Instagram"
+   ],
+   "response": "Oops, looks like the code you used was incorrect. Please check and try again.",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*3*4#",
+   "path": [
+    "Menu *312*3#",
+    "TikTok"
+   ],
+   "response": "TikTok\n1.N400 for 2GB/7 days\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*3*5#",
+   "path": [
+    "Menu *312*3#",
+    "All Social Bundles"
+   ],
+   "response": "For use on all social apps\n1.Monthly @ N450 for 1.2GB\n0.Back",
+   "error": null,
+   "route": [
+    "*312*3#",
+    "5"
+   ]
+  },
+  {
+   "code": "*312*4*2#",
+   "path": [
+    "Menu *312*4#",
+    "Broadband Bundles"
+   ],
+   "response": "1.Capped Plans\n2.Unlimited Plans\n3.5G ODU Plan\n4.Broadband Points balance\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "2"
+   ]
+  },
+  {
+   "code": "*312*4*3#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles"
+   ],
+   "response": "1.Basic Plan (Indoor)\n2.Advanced Plan (Indoor_512 users)\n3.Advanced Plan (Outdoor_256 users)\n4.Top-up Plan\n0.Back",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3"
+   ]
+  },
+  {
+   "code": "*312*4*4#",
+   "path": [
+    "Menu *312*4#",
+    "Data Coupon"
+   ],
+   "response": "1.Redeem Data Coupon\n2.Data Coupon status\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "4"
+   ]
+  },
+  {
+   "code": "*312*4*5#",
+   "path": [
+    "Menu *312*4#",
+    "Check balances"
+   ],
+   "response": "1.Thryve bundles\n2.Voice bundles\n3.MSME Learning bundle\n4.Corporate Datashare Beneficiary Balance check\n99.Next\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "5"
+   ]
+  },
+  {
+   "code": "*312*4*2*1#",
+   "path": [
+    "Menu *312*4#",
+    "Broadband Bundles",
+    "Capped Plans"
+   ],
+   "response": "1.Monthly Bundles \n2.3 Months Bundle\n3.Yearly Bundle\n0.Back",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "2",
+    "1"
+   ]
+  },
+  {
+   "code": "*312*4*3*1#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Basic Plan (Indoor)"
+   ],
+   "response": "1.250GB @ N43,000\n2.300GB @ N49,000\n3.500GB @ N58,000\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "1"
+   ]
+  },
+  {
+   "code": "*312*4*3*2#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Advanced Plan (Indoor_512 users)"
+   ],
+   "response": "1.250GB @ N46,000\n2.300GB @ N52,000\n3.500GB @ N61,000\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "2"
+   ]
+  },
+  {
+   "code": "*312*4*3*3#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Advanced Plan (Outdoor_256 users)"
+   ],
+   "response": "1.250GB @ N48,000\n2.300GB @ N54,000\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "3"
+   ]
+  },
+  {
+   "code": "*312*4*3*4#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Top-up Plan"
+   ],
+   "response": "1.12GB @ N4,000\n2.30GB @ N8,000\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "code": "*312*4*4*2#",
+   "path": [
+    "Menu *312*4#",
+    "Data Coupon",
+    "Data Coupon status"
+   ],
+   "response": "Input your coupon code",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "4",
+    "2"
+   ]
+  },
+  {
+   "code": "*312*4*5*99#",
+   "path": [
+    "Menu *312*4#",
+    "Check balances"
+   ],
+   "response": "5.Corporate Datashare Sponsor Balance check\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "5",
+    "99"
+   ]
+  },
+  {
+   "code": "*312*4*2*1*1#",
+   "path": [
+    "Menu *312*4#",
+    "Broadband Bundles",
+    "Capped Plans",
+    "Monthly Bundles"
+   ],
+   "response": "1.30GB Monthly Broadband Plan @N9,000\n2.60GB Monthly Broadband Plan @N14,500\n3.120GB Monthly Broadband Plan @N24,000\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "2",
+    "1",
+    "1"
+   ]
+  },
+  {
+   "code": "*312*4*2*1*2#",
+   "path": [
+    "Menu *312*4#",
+    "Broadband Bundles",
+    "Capped Plans",
+    "3 Months Bundle"
+   ],
+   "response": "1.450GB 3-Month Broadband Plan @N75,000\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "2",
+    "1",
+    "2"
+   ]
+  },
+  {
+   "code": "*312*4*2*1*3#",
+   "path": [
+    "Menu *312*4#",
+    "Broadband Bundles",
+    "Capped Plans",
+    "Yearly Bundle"
+   ],
+   "response": "1.1.5TB Yearly Broadband Plan @N225,000\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "2",
+    "1",
+    "3"
+   ]
+  },
+  {
+   "code": "*312*5*1#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData"
+   ],
+   "response": "1.XtraData 500 \n2.XtraData 1500 \n3.XtraData 3000 \n4.XtraData 5500 \n5.XtraData 10000\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*5*3#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "Value Data"
+   ],
+   "response": "1.6.75GB at N3,000\n2.14.5GB at N5,000\n3.34GB at N10,000\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*5*4#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "Converged"
+   ],
+   "response": "4",
+   "error": null,
+   "route": [
+    "*312*5#",
+    "4"
+   ]
+  },
+  {
+   "code": "*312*5*99#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval"
+   ],
+   "response": "5.XtraData+\n6.Eligible Int'l Destinations\n0.Back",
+   "error": null,
+   "route": [
+    "*312*5#",
+    "99"
+   ]
+  },
+  {
+   "code": "*312*5*1*1#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData",
+    "XtraData 500"
+   ],
+   "response": "Buy XtraData500 @ N500 & get 600MB+2mins+2 SMS, valid for 7 days. To proceed, select:\n1.Auto-Renew\n2.One-off\n0.Back",
+   "error": null,
+   "route": [
+    "*312*5*1#",
+    "1"
+   ]
+  },
+  {
+   "code": "*312*5*1*2#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData",
+    "XtraData 1500"
+   ],
+   "response": "Buy XtraData1500 @ N1500 & get 1.8GB+6mins+5 SMS, valid for 30 days. To proceed, select:\n1.Auto-Renew\n2.One-off\n0.Back",
+   "error": null,
+   "route": [
+    "*312*5*1#",
+    "2"
+   ]
+  },
+  {
+   "code": "*312*5*1*3#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData",
+    "XtraData 3000"
+   ],
+   "response": "Buy XtraData3000 @ N3000 & get 5.5GB+8mins+7 SMS, valid for 30 days. To proceed, select:\n1.Auto-Renew\n2.One-off\n0.Back",
+   "error": null,
+   "route": [
+    "*312*5*1#",
+    "3"
+   ]
+  },
+  {
+   "code": "*312*5*1*4#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData",
+    "XtraData 5500"
+   ],
+   "response": "Buy XtraData5500 @ N5500 & get 12.5GB+36mins+15 SMS, valid for 30 days. To proceed, select:\n1.Auto-Renew\n2.One-off\n0.Back",
+   "error": null,
+   "route": [
+    "*312*5*1#",
+    "4"
+   ]
+  },
+  {
+   "code": "*312*5*1*5#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData",
+    "XtraData 10000"
+   ],
+   "response": "Buy XtraData10000 @ N10000 & get 35GB+43.7mins, valid for 30 days. To proceed, select:\n1.Auto-Renew\n2.One-off\n0.Back",
+   "error": null,
+   "route": [
+    "*312*5*1#",
+    "5"
+   ]
+  },
+  {
+   "code": "*312*5*99*5#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData+"
+   ],
+   "response": "XtraData+ bundles give U Airtime, Data, Video, Music, Games & Callerfeel\n1.XtraData+300\n2.XtraData+500\n3.XtraData+5000\n0.Back",
+   "error": null,
+   "route": [
+    "*312*5#",
+    "99",
+    "5"
+   ]
+  },
+  {
+   "code": "*312*5*99*5*1#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData+",
+    "XtraData+300"
+   ],
+   "response": "Get N250 Talk, 250MB Data, Audiomack, Callefeel & Sony one and Gameworld\n1.Auto-Renew\n2.One-off\n0.Back",
+   "error": null,
+   "route": [
+    "*312*5#",
+    "99",
+    "5",
+    "1"
+   ]
+  },
+  {
+   "code": "*312*5*99*5*2#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData+",
+    "XtraData+500"
+   ],
+   "response": "Get N425 Talk, 600MB Data, Audiomack, Callefeel & Sony one and Gameworld\n1.Auto-Renew\n2.One-off\n0.Back",
+   "error": null,
+   "route": [
+    "*312*5#",
+    "99",
+    "5",
+    "2"
+   ]
+  },
+  {
+   "code": "*312*5*99*5*3#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "XtraData+",
+    "XtraData+5000"
+   ],
+   "response": "Get N4,500 Talk, 13GB Data, uduX, Callefeel & Sony one and Gameworld\n1.Auto-Renew\n2.One-off\n0.Back",
+   "error": null,
+   "route": [
+    "*312*5#",
+    "99",
+    "5",
+    "3"
+   ]
+  },
+  {
+   "code": "*312*1*9*1#",
+   "path": [
+    "Data plans/Others",
+    "Binge Bundles",
+    "1GB offer details"
+   ],
+   "response": "Get 1GB+1.5mins Daily Plan for N500. To proceed, select:\n1.Auto-Renew\n2.One-off\n3.Buy for a Friend\n4.Redeem Promo Code\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*9*2#",
+   "path": [
+    "Data plans/Others",
+    "Binge Bundles",
+    "1.5GB offer details"
+   ],
+   "response": "Get 1.5GB+100MB YT Music for N600. To proceed, select:\n1.Auto-Renew\n2.One-off\n3.Buy for a Friend\n4.Redeem Promo Code\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*9*3#",
+   "path": [
+    "Data plans/Others",
+    "Binge Bundles",
+    "2.5GB offer details"
+   ],
+   "response": "You will pay N900 for 2.5GB 2-Day Plan. To proceed, select:\n1.Auto-Renew\n2.One-off\n3.Buy for a Friend\n4.Redeem Promo Code\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*9*4#",
+   "path": [
+    "Data plans/Others",
+    "Binge Bundles",
+    "3.2GB offer details"
+   ],
+   "response": "You will pay N1,000 for 3.2GB 2-Day Plan. To proceed, select:\n1.Auto-Renew\n2.One-off\n3.Buy for a Friend\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*9*5#",
+   "path": [
+    "Data plans/Others",
+    "Binge Bundles",
+    "6GB offer details"
+   ],
+   "response": "Get 6GB Weekly Plan for N2,500. To proceed, select:\n1.Auto-Renew\n2.One-off\n3.Buy for a Friend\n4.Redeem Promo Code\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*9*6#",
+   "path": [
+    "Data plans/Others",
+    "Binge Bundles",
+    "11GB offer details"
+   ],
+   "response": "Get 11GB Weekly Plan for N3,500. To proceed, select:\n1.Auto-Renew\n2.One-off\n3.Buy for a Friend\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*10*1#",
+   "path": [
+    "Data plans/Others",
+    "Gaming Bundles",
+    "25GB offer details"
+   ],
+   "response": "You will pay N5,000 for 25GB Gamer's Lite weekly plan. To proceed, select:\n1.Auto-Renew\n2.One-off\n3.Buy for a Friend\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*1*10*2#",
+   "path": [
+    "Data plans/Others",
+    "Gaming Bundles",
+    "110GB offer details"
+   ],
+   "response": "You will pay N20,000 for 110GB Gamer's Premium monthly plan. To proceed, select:\n1.Auto-Renew\n2.One-off\n3.Buy for a Friend\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*4*3*1*1#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Basic Plan (Indoor)",
+    "250GB offer details"
+   ],
+   "response": "You will be charged N43,000 for 250GB monthly Enterprise Wi-Fi bundle. To proceed select\n1.Auto-Renew\n2.One-off\n3.Buy for Others\n0.Back",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "1",
+    "1"
+   ]
+  },
+  {
+   "code": "*312*4*3*1*2#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Basic Plan (Indoor)",
+    "300GB offer details"
+   ],
+   "response": "You will be charged N49,000 for 300GB monthly Enterprise Wi-Fi bundle. To proceed select\n1.Auto-Renew\n2.One-off\n3.Buy for Others\n0.Back",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "1",
+    "2"
+   ]
+  },
+  {
+   "code": "*312*4*3*1*3#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Basic Plan (Indoor)",
+    "500GB offer details"
+   ],
+   "response": "You will be charged N58,000 for 500GB monthly Enterprise Wi-Fi bundle. To proceed select\n1.Auto-Renew\n2.One-off\n3.Buy for Others\n0.Back",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "1",
+    "3"
+   ]
+  },
+  {
+   "code": "*312*4*3*2*1#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Advanced Plan (Indoor_512 users)",
+    "250GB offer details"
+   ],
+   "response": "You will be charged N46,000 for 250GB monthly Enterprise Wi-Fi bundle. To proceed select\n1.Auto-Renew\n2.One-off\n3.Buy for Others\n0.Back",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "2",
+    "1"
+   ]
+  },
+  {
+   "code": "*312*4*3*2*2#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Advanced Plan (Indoor_512 users)",
+    "300GB offer details"
+   ],
+   "response": "You will be charged N52,000 for 300GB monthly Enterprise Wi-Fi bundle. To proceed select\n1.Auto-Renew\n2.One-off\n3.Buy for Others\n0.Back",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "code": "*312*4*3*2*3#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Advanced Plan (Indoor_512 users)",
+    "500GB offer details"
+   ],
+   "response": "You will be charged N61,000 for 500GB monthly Enterprise Wi-Fi bundle. To proceed select\n1.Auto-Renew\n2.One-off\n3.Buy for Others\n0.Back",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "code": "*312*4*3*3*1#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Advanced Plan (Outdoor_256 users)",
+    "250GB offer details"
+   ],
+   "response": "You will be charged N48,000 for 250GB monthly Enterprise Wi-Fi bundle. To proceed select\n1.Auto-Renew\n2.One-off\n3.Buy for Others\n0.Back",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "3",
+    "1"
+   ]
+  },
+  {
+   "code": "*312*4*3*3*2#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Advanced Plan (Outdoor_256 users)",
+    "300GB offer details"
+   ],
+   "response": "You will be charged N54,000 for 300GB monthly Enterprise Wi-Fi bundle. To proceed select\n1.Auto-Renew\n2.One-off\n3.Buy for Others\n0.Back",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "3",
+    "2"
+   ]
+  },
+  {
+   "code": "*312*4*3*4*1#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Top-up Plan",
+    "12GB offer details"
+   ],
+   "response": "You will be charged N4,000 for 12GB Top up Enterprise Wi-Fi bundle. To proceed select:\n1.One-Off\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "4",
+    "1"
+   ]
+  },
+  {
+   "code": "*312*4*3*4*2#",
+   "path": [
+    "Menu *312*4#",
+    "Enterprise Wifi Bundles",
+    "Top-up Plan",
+    "30GB offer details"
+   ],
+   "response": "You will be charged N8,000 for 30GB Top up Enterprise Wi-Fi bundle. To proceed select:\n1.One-Off\n0.Back\n00.MainMenu",
+   "error": null,
+   "route": [
+    "*312*4#",
+    "3",
+    "4",
+    "2"
+   ]
+  },
+  {
+   "code": "*312*5*3*1#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "Value Data",
+    "6.75GB offer details"
+   ],
+   "response": "Buy ValueData3000 @ N3000 & get 6.75GB valid for 30 days. To proceed, select:\n1.Auto-Renew\n2.One-off\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*5*3*2#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "Value Data",
+    "14.5GB offer details"
+   ],
+   "response": "Buy ValueData5000 @ N5000 & get 14.5GB valid for 30 days. To proced, select:\n1.Auto-Renew\n2.One-off\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*312*5*3*3#",
+   "path": [
+    "Standard local calls @30k/s. Buy Xtraval",
+    "Value Data",
+    "34GB offer details"
+   ],
+   "response": "Buy 34GB at N10,000. Valid for 30 days. To proceed, select:\n1.Auto-Renew\n2.One-off\n0.Back",
+   "error": null,
+   "route": null
+  },
+  {
+   "code": "*406*3#",
+   "path": [
+    "Nightlife Bundles"
+   ],
+   "response": "Enjoy MTN X Nightlife browsing from 11pm-6am (Fair usage policy of 2GB applies)\n1. 500MB MTN X Nightlife @N75\n2. Balance\n0. Back",
+   "error": null,
+   "route": [
+    "*406#",
+    "3"
+   ]
+  },
+  {
+   "code": "*406*4#",
+   "path": [
+    "MTN X Stream Bundle"
+   ],
+   "response": "1. 1GB MTN X Stream Bundle at N300. Valid 3 days\n2. MTN X Stream Balance\n\n99. Next",
+   "error": null,
+   "route": [
+    "*406#",
+    "4"
+   ]
+  },
+  {
+   "code": "*406*5#",
+   "path": [
+    "Goodybag"
+   ],
+   "response": "1.WhatsApp\n2.Facebook\n3.Instagram\n4.TikTok",
+   "error": null,
+   "route": [
+    "*406#",
+    "5"
+   ]
+  },
+  {
+   "code": "*406*4*99#",
+   "path": [
+    "MTN X Stream Bundle"
+   ],
+   "response": "3. Manage MTN X Stream Bundle\n\n0. Back",
+   "error": null,
+   "route": [
+    "*406#",
+    "4",
+    "99"
+   ]
+  },
+  {
+   "code": "*406*5*1#",
+   "path": [
+    "Goodybag",
+    "WhatsApp"
+   ],
+   "response": "WhatsApp\n1.Daily @ N25 for 20MB\n0.Back",
+   "error": null,
+   "route": [
+    "*406#",
+    "5",
+    "1"
+   ]
+  },
+  {
+   "code": "*406*5*2#",
+   "path": [
+    "Goodybag",
+    "Facebook"
+   ],
+   "response": "Facebook\n1.Daily @ N25 for 20MB\n0.Back",
+   "error": null,
+   "route": [
+    "*406#",
+    "5",
+    "2"
+   ]
+  },
+  {
+   "code": "*406*5*4#",
+   "path": [
+    "Goodybag",
+    "TikTok"
+   ],
+   "response": "TikTok\n1.N400 for 2GB/7 days\n0.Back",
+   "error": null,
+   "route": [
+    "*406#",
+    "5",
+    "4"
+   ]
+  },
+  {
+   "code": "*406*4*99*3#",
+   "path": [
+    "MTN X Stream Bundle",
+    "Manage MTN X Stream Bundle"
+   ],
+   "response": "1. View Active MTN X Stream Bundle\n2. Opt-in for Auto-renewal\n3. Opt-out of Auto-renewal\n\n0. Back\n00. Main Menu",
+   "error": null,
+   "route": [
+    "*406#",
+    "4",
+    "99",
+    "3"
+   ]
+  }
+ ],
+ "requests": 0,
+ "note": null,
+ "live": [
+  "*121",
+  "*312#",
+  "*121#",
+  "*406#",
+  "*312*2#",
+  "*312*3#",
+  "*312*4#",
+  "*312*5#",
+  "*406*2#",
+  "*312*1*7*3",
+  "*312*1*99*16",
+  "*312*1*99*12*4",
+  "*406*5*3"
+ ]
+}
